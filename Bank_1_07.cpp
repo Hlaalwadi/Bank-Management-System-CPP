@@ -35,7 +35,7 @@ stClient_Data stRead_ClientData()
 	cout << "Please enter client data .\n";
 
 	cout << "\nAccount number : ";
-	//Usage of std::ws will extract all the whitesapce character 
+	//Usage of std::ws will extract all the whitesapce characterÂ 
 	getline(cin >> ws, stClient.account_number);
 
 
@@ -44,7 +44,7 @@ stClient_Data stRead_ClientData()
 
 		cout << "the Account number [" << stClient.account_number << "] already used please enter a new one :";
 	
-		//Usage of std::ws will extract all the whitesapce character 
+		//Usage of std::ws will extract all the whitesapce characterÂ 
 		getline(cin >> ws, stClient.account_number);
 
 
@@ -251,7 +251,7 @@ void Print_File_Content( )
 	vector <stClient_Data> Clients = GetFile_Content(Clients_FileName);
 
 
-	cout << setw(50) << "Clients Data (" << Clients.size() << ")" << endl;
+	cout << "\t\t\tClients Data (" << Clients.size() << ")" << endl;
 	cout << "\n\n ---------------------------------------------------------------------------------------------------------------------\n";
 	cout << "-----------------------------------------------------------------------------------------------------------------------\n\n";
 
@@ -428,7 +428,7 @@ stClient_Data Change_Data(string Acc)
 	stClient.account_number = Acc;
 
 
-	//Usage of std::ws will extract all the whitesapce character 
+	//Usage of std::ws will extract all the whitesapce characterÂ 
 	cout << "\nPin code : ";
 	getline(cin >> ws, stClient.pinCode);
 
